@@ -1,0 +1,21 @@
+{
+  "name": "ai-refactor-agent",
+  "version": "1.0.0",
+  "description": "Production-grade AI Code Refactor Agent using chunking, summarization, and LLM",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "refactor": "node main.js"
+  },
+  "dependencies": {
+    "acorn": "^8.11.3",
+    "axios": "^1.6.7",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0",
+    "p-limit": "^5.0.0",
+    "winston": "^3.11.0"
+  }
+}
